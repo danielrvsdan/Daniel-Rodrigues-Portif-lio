@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio — Seu Nome</title>
+
+  <!-- Ligação com os próximos arquivos (ainda vazios) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- O conteúdo virá aqui -->
+
+
+<header>
+  <nav aria-label="Principal">
+    <a href="#sobre">Quem sou eu ?</a>
+    <a href="#formacao">Formação</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Seção 1: Sobre mim -->
+  <section id="sobre">
+    <h1>Eu me chamo Daniel Rodrigues</h1>
+    <p>Breve apresentação: quem é você, hobbies, o que te motiva etc.</p>
+  </section>
+
+  <!-- Seção 2: Formação -->
+  <section id="formacao">
+    <h2>Formação & Idiomas</h2>
+    <ul>
+      <li>Curso/Instituição/Ano</li>
+      <li>Outro curso relevante</li>
+      <li>Idiomas: PT (nativo), EN (intermediário), ...</li>
+    </ul>
+  </section>
+
+  <!-- Seção 3: Portfólio -->
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>Links para trabalhos/exercícios (podem ser páginas simples ou re-feitos de aula).</p>
+    <ul>
+      <li><a href="https://exemplo.com/projeto1" target="_blank" rel="noopener">Projeto 1</a></li>
+      <li><a href="https://exemplo.com/projeto2" target="_blank" rel="noopener">Projeto 2</a></li>
+    </ul>
+  </section>
+
+  <!-- Seção 4: Contato (HTML visual; sem backend ainda) -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <form action="#" method="post">
+      <label>
+        Nome
+        <input type="text" name="nome" required>
+      </label>
+
+      <label>
+        E-mail
+        <input type="email" name="email" required>
+      </label>
+
+      <label>
+        Mensagem
+        <textarea name="mensagem" rows="5" required></textarea>
+      </label>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <small>&copy; <span id="ano"></span> Daniel Rodrigues. Todos os direitos reservados.</small>
+</footer>
+</body>
+</html>
